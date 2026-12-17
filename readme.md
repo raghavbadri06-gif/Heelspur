@@ -1,7 +1,17 @@
 
 
 > 
-> > **Note:** This work has been ***Published*** in the ***Biomedical Signal Processing and Control*** journal, Elsevier. 
+> > **Note:** This work has been ***Published*** in the ***Biomedical Signal Processing and Control*** journal, Elsevier.
+> >
+> > Note on Repository Access
+
+**We apologize for any inconvenience caused when accessing the repository link provided in the manuscript. In some cases, the trailing full stop (period) may be included when clicking the link, preventing it from opening the correct webpage.**
+
+Please remove the trailing punctuation if you encounter this issue and access the repository using the link below.
+
+Repository: https://github.com/raghavbadri06-gif/Heelspur
+
+**Thank you for visiting our repository. We warmly welcome you!**
 
 The framework has been named as SCA-Net. This repository has all the models that are used and compared in this study, namely:
 
